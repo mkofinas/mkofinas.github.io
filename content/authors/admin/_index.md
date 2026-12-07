@@ -381,6 +381,13 @@ online_courses:
     url: "https://www.coursera.org/learn/addiction-and-the-brain"
 
 reviewer:
+  - title: "NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality"
+    <!-- organization: NeurIPS -->
+    organization_url: https://artifactsasdata.org/
+    years:
+      - year: 2026
+        date_end: "2026-09-01"
+        url: "https://artifactsasdata.org/"
   - title: "ICML 2026 Workshop on Weight-Space Symmetries: from Foundations to Practical Applications"
     <!-- organization: Iclr -->
     organization_url: https://www.weightsymmetry.com/
@@ -392,6 +399,9 @@ reviewer:
     <!-- organization: Iclr -->
     organization_url: https://iclr.cc/
     years:
+      - year: 2027
+        date_end: "2026-11-01"
+        url: "https://iclr.cc/Conferences/2027"
       - year: 2026
         date_end: "2025-11-01"
         url: "https://iclr.cc/Conferences/2026"
@@ -500,6 +510,13 @@ teaching:
     location: Amsterdam, The Netherlands
     date_start: "2023-04-01"
     date_end: "2023-06-01"
+  - position: Machine Learning for Climate Science, Lecturer, Co-organizer
+    company_name: Vrije Universiteit Amsterdam, MSc AI, AI for Climate Track
+    company_url: ''
+    <!-- company_logo: vrije_universiteit_amsterdam -->
+    location: Amsterdam, The Netherlands
+    date_start: "2027-02-01"
+    date_end: "2027-03-01"
 
 supervision:
   - position: "Driving on Data: Object Detection in Urban Driving Scenes"
@@ -567,13 +584,34 @@ supervision:
     date_start: "2025-03-01"
     date_end: "2025-11-01"
   - position: "ViTAA: Uncovering extreme and persistent atmospheric patterns using Vision Transformers"
-    name: Kevin Belderbos
+    name: Kevin Belderbos (co-supervised with Melinda Galfi)
     company_name: Vrije Universiteit Amsterdam, MSc AI
     company_url: ''
     <!-- company_logo: vrije_universiteit_amsterdam -->
     location: Amsterdam, The Netherlands
     date_start: "2026-02-01"
     date_end: "2026-10-01"
+  - position: "Representation learning for weather and atmospheric dynamics"
+    name: Alexandros Vallatos
+    company_name: Vrije Universiteit Amsterdam, MSc AI
+    company_url: ''
+    <!-- company_logo: vrije_universiteit_amsterdam -->
+    location: Amsterdam, The Netherlands
+    date_start: "2026-10-01"
+  - position: "Neural Operators for sub-seasonal weather forecasting"
+    name: Mick F. J. Robben  (co-supervised with Eliot Walt)
+    company_name: Vrije Universiteit Amsterdam, MSc AI
+    company_url: ''
+    <!-- company_logo: vrije_universiteit_amsterdam -->
+    location: Amsterdam, The Netherlands
+    date_start: "2026-12-01"
+  - position: "EvolvingArchetypes: Data-driven discovery of extreme non-stationary atmospheric patterns in a changing climate"
+    name: Giorgos Fouskaris (co-supervised with Melinda Galfi)
+    company_name: Vrije Universiteit Amsterdam, MSc AI
+    company_url: ''
+    <!-- company_logo: vrije_universiteit_amsterdam -->
+    location: Amsterdam, The Netherlands
+    date_start: "2026-12-01"
 
 phd_supervision:
   - position: Deep learning for extended-range weather forecasting
