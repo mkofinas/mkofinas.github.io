@@ -584,7 +584,7 @@ supervision:
     date_start: "2025-03-01"
     date_end: "2025-11-01"
   - position: "ViTAA: Uncovering extreme and persistent atmospheric patterns using Vision Transformers"
-    name: Kevin Belderbos (co-supervised with Melinda Galfi)
+    name: Kenji Belderbos (co-supervised with Melinda Galfi)
     company_name: Vrije Universiteit Amsterdam, MSc AI
     company_url: ''
     <!-- company_logo: vrije_universiteit_amsterdam -->
