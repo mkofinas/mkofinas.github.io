@@ -598,13 +598,6 @@ supervision:
     <!-- company_logo: vrije_universiteit_amsterdam -->
     location: Amsterdam, The Netherlands
     date_start: "2026-10-01"
-  - position: "Neural Operators for sub-seasonal weather forecasting"
-    name: Mick F. J. Robben  (co-supervised with Eliot Walt)
-    company_name: Vrije Universiteit Amsterdam, MSc AI
-    company_url: ''
-    <!-- company_logo: vrije_universiteit_amsterdam -->
-    location: Amsterdam, The Netherlands
-    date_start: "2026-12-01"
   - position: "EvolvingArchetypes: Data-driven discovery of extreme non-stationary atmospheric patterns in a changing climate"
     name: Giorgos Fouskaris (co-supervised with Melinda Galfi)
     company_name: Vrije Universiteit Amsterdam, MSc AI
